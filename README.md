@@ -1,16 +1,12 @@
-# myapp
+# Prompt
 
-A new Flutter project.
+En base a este ejemplo, crea un archivo .dart lenguaje dartflutter.
+Utiliza card y column, las imagenes seran raw de github, en los links coloca una imagen aleatoria como placeholder y la informacion de la derecha dejala como "Tarjeta1" y "descripcion".
+Deben ser 5 tarjetas.
 
-## Getting Started
+# WEB
+<img width="625" height="895" alt="image" src="https://github.com/user-attachments/assets/e2f6e1fe-f01e-4792-a942-9dfef250dccd" />
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# MOBILE
+<img width="289" height="480" alt="image" src="https://github.com/user-attachments/assets/db085f70-21be-4d17-9845-af3fffe88d20" />
+<img width="288" height="486" alt="image" src="https://github.com/user-attachments/assets/565e565b-67b7-4353-a3ce-df4df286925e" />
